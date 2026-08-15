@@ -1,0 +1,26 @@
+name: umud
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - numpy
+  - pandas
+  - matplotlib
+  - seaborn
+  - scikit-learn
+  - scikit-image
+  - jupyter
+  - ipykernel
+  - pip:
+      - torch==2.3.1+cu121
+      - torchvision==0.18.1+cu121
+      - --extra-index-url https://download.pytorch.org/whl/cu121
+      - segmentation-models-pytorch==0.3.4
+      - albumentations==1.4.14
+      - opencv-python-headless==4.10.0.84
+      - tqdm==4.66.5
+      - kaggle==1.6.17
